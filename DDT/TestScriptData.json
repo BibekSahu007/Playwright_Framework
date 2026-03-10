@@ -1,0 +1,15 @@
+{
+  "employee": {
+    "bId": "TE-",
+    "fname": "Dogesh",
+    "lname": "Bhai",
+    "email": "dogesh",
+    "phn": "9876543212"
+  },
+  "payroll": {
+    "dd": "active",
+    "contact": "abc",
+    "employeeName": "Dogesh",
+    "amount": "50000"
+  }
+}
